@@ -1,3 +1,5 @@
+
+
 # react-native-proxy
 React Native performance improver made easy :)
 
@@ -17,7 +19,7 @@ App.js
 /* Loading views and proxy */
 
 import React from 'react'
-import Views from './Views.js'
+import Views from './proxy.js'
 
 export default App = () => (
   <Views />
@@ -39,5 +41,3 @@ const navigation = useNavigation()
 
 ### Limitations
 `navigation.navigate` x `navigation.push` to work properly you must use push instead of navigate. The method navigate reuses the view which leads in navigate to Proxy again. But you can still using `navigate` outside the proxy.
-
-
